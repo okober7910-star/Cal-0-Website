@@ -300,11 +300,7 @@ details p { margin: 16px 0 0; }
   overflow: hidden;
   clip-path: inset(50%);
 }
-.hero-mobile-actions .price-pair {
-  grid-column: 1 / -1;
-  justify-self: center;
-  margin-bottom: 2px;
-}
+.pack-mobile-price { display: none; }
 .pack-detail .price-pair { margin-inline-start: .45em; }
 .catalog-purchase > .price-pair {
   display: flex;
@@ -312,5 +308,7 @@ details p { margin: 16px 0 0; }
   margin-bottom: 10px;
 }
 @media (max-width: 800px) {
-  .pack-detail .price-pair { display: none; }
+  .pack-mobile-price { display: inline; }
+  .pack-detail .price-pair,
+  .catalog-purchase > .price-pair { display: none; }
 }
